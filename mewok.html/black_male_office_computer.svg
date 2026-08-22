@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1f2937"/>
+      <stop offset="100%" stop-color="#4b5563"/>
+    </linearGradient>
+    <linearGradient id="deskGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2d3748"/>
+      <stop offset="100%" stop-color="#374151"/>
+    </linearGradient>
+    <radialGradient id="faceGrad" cx="50%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#3b2c23"/>
+      <stop offset="100%" stop-color="#1f1410"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#bgGrad)"/>
+  <g opacity="0.15">
+    <circle cx="270" cy="180" r="120" fill="#ffffff"/>
+    <circle cx="930" cy="120" r="80" fill="#ffffff"/>
+    <circle cx="820" cy="620" r="100" fill="#ffffff"/>
+  </g>
+
+  <rect x="140" y="520" width="920" height="180" rx="24" fill="url(#deskGrad)"/>
+  <rect x="220" y="440" width="760" height="100" rx="20" fill="#111827"/>
+  <rect x="320" y="360" width="560" height="220" rx="32" fill="#0f172a"/>
+  <rect x="360" y="400" width="480" height="140" rx="16" fill="#1e293b"/>
+  <rect x="400" y="440" width="400" height="80" rx="12" fill="#60a5fa"/>
+  <rect x="520" y="505" width="160" height="30" rx="8" fill="#cbd5e1"/>
+
+  <rect x="450" y="600" width="300" height="30" rx="10" fill="#111827"/>
+  <rect x="640" y="610" width="220" height="20" rx="10" fill="#374151"/>
+
+  <circle cx="470" cy="270" r="74" fill="url(#faceGrad)"/>
+  <ellipse cx="470" cy="298" rx="90" ry="22" fill="#0f172a"/>
+  <path d="M430 235 C430 225 445 215 470 215 C495 215 510 225 510 235 C510 245 495 255 470 255 C445 255 430 245 430 235 Z" fill="#0f172a"/>
+  <path d="M431 272 C431 262 440 255 450 255 C460 255 468 262 468 272 C468 282 460 290 450 290 C440 290 431 282 431 272 Z" fill="#ffffff"/>
+  <circle cx="449" cy="274" r="6" fill="#0f172a"/>
+  <path d="M490 272 C490 262 499 255 509 255 C519 255 528 262 528 272 C528 282 519 290 509 290 C499 290 490 282 490 272 Z" fill="#ffffff"/>
+  <circle cx="507" cy="274" r="6" fill="#0f172a"/>
+  <path d="M430 325 C430 305 510 305 510 325 C510 345 430 345 430 325 Z" fill="#0f172a"/>
+
+  <path d="M350 320 C330 320 320 340 320 360 V420 C320 440 330 460 350 460 H370 V520 H430 V460 H510 V520 H570 V460 H650 V520 H710 V460 H760 V520 H820 V460 H850 C870 460 880 440 880 420 V360 C880 340 870 320 850 320 H350 Z" fill="#1f2937"/>
+  <path d="M350 320 C350 300 370 280 430 280 C470 280 530 285 580 285 C640 285 700 280 740 280 C790 280 850 300 850 320" fill="#111827"/>
+  <path d="M370 360 C370 345 385 335 405 335 H465 C485 335 500 345 500 360 V420 H370 V360 Z" fill="#334155"/>
+
+  <path d="M760 560 L820 560 C830 560 838 567 838 577 L838 600 C838 610 830 617 820 617 L760 617 C750 617 742 610 742 600 L742 577 C742 567 750 560 760 560 Z" fill="#d1d5db"/>
+  <path d="M760 560 L760 620 L742 620 L742 577 C742 567 750 560 760 560 Z" fill="#9ca3af"/>
+
+  <path d="M780 310 C760 300 740 320 740 340 C740 360 760 380 780 380 C800 380 820 360 820 340 C820 320 800 300 780 310 Z" fill="#1f2937"/>
+  <rect x="690" y="320" width="100" height="20" rx="10" fill="#52606d"/>
+  <rect x="720" y="340" width="60" height="8" rx="4" fill="#cbd5e1"/>
+
+  <text x="600" y="760" fill="#e2e8f0" font-family="Inter, Arial, sans-serif" font-size="42" font-weight="700">Modern office setup — working on a computer</text>
+</svg>
